@@ -1,0 +1,22 @@
+import java.util.Scanner;
+public class Main{
+    public static void main(String[] args){
+
+        Scanner sc= new Scanner(System.in);
+
+
+        int n1=sc.nextInt();
+        int n2=sc.nextInt();
+        int n3=sc.nextInt();
+        int n4=sc.nextInt();
+        int n5=sc.nextInt();
+      
+
+        System.out.println("tamil :" + n1);
+        System.out.println("english :" + n2);
+        System.out.println("maths :" + n3);
+        System.out.println("science :" + n4);
+        System.out.println("social :" + n5);
+    }
+        
+    }
